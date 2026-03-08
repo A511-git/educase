@@ -1,0 +1,283 @@
+{
+  "info": {
+    "_postman_id": "bb887dcc-0ab8-4a3f-a75c-27f95204226b",
+    "name": "backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49386451",
+    "_collection_link": "https://go.postman.co/collection/49386451-bb887dcc-0ab8-4a3f-a75c-27f95204226b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "View School Listing",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/listSchools?latitude=26.8467&longitude=80.946",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "listSchools"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "26.8467"
+            },
+            {
+              "key": "longitude",
+              "value": "80.946"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "View School Listing",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/listSchools?latitude=26.8467&longitude=80.946",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "listSchools"
+              ],
+              "query": [
+                {
+                  "key": "latitude",
+                  "value": "26.8467"
+                },
+                {
+                  "key": "longitude",
+                  "value": "80.946"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Access-Control-Allow-Credentials",
+              "value": "true"
+            },
+            {
+              "key": "Access-Control-Expose-Headers",
+              "value": "Authorization"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "4659"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1233-rQIl2YhtFjNyL39EC2kLxjylVXU\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 08 Mar 2026 10:38:21 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 200,\n    \"data\": [\n        {\n            \"id\": 1,\n            \"name\": \"City Public School\",\n            \"address\": \"Gomti Nagar, Lucknow\",\n            \"latitude\": 26.84670066833496,\n            \"longitude\": 80.94619750976562,\n            \"distance\": 0.019594884676807377\n        },\n        {\n            \"id\": 3,\n            \"name\": \"St. Mary's Convent School\",\n            \"address\": \"Hazratganj, Lucknow\",\n            \"latitude\": 26.846200942993164,\n            \"longitude\": 80.9468002319336,\n            \"distance\": 0.09686275946753028\n        },\n        {\n            \"id\": 29,\n            \"name\": \"Global School\",\n            \"address\": \"Husainganj, Lucknow\",\n            \"latitude\": 26.84000015258789,\n            \"longitude\": 80.93000030517578,\n            \"distance\": 1.7535048956616364\n        },\n        {\n            \"id\": 16,\n            \"name\": \"Oxford Public School\",\n            \"address\": \"Charbagh, Lucknow\",\n            \"latitude\": 26.829999923706055,\n            \"longitude\": 80.93000030517578,\n            \"distance\": 2.4430120115318164\n        },\n        {\n            \"id\": 12,\n            \"name\": \"National Public School\",\n            \"address\": \"Aminabad, Lucknow\",\n            \"latitude\": 26.850000381469727,\n            \"longitude\": 80.91999816894531,\n            \"distance\": 2.6055808077214984\n        },\n        {\n            \"id\": 5,\n            \"name\": \"St Francis School\",\n            \"address\": \"Mahanagar, Lucknow\",\n            \"latitude\": 26.8700008392334,\n            \"longitude\": 80.94999694824219,\n            \"distance\": 2.6210979581445812\n        },\n        {\n            \"id\": 14,\n            \"name\": \"Little Flower School\",\n            \"address\": \"Chowk, Lucknow\",\n            \"latitude\": 26.860200881958008,\n            \"longitude\": 80.91500091552734,\n            \"distance\": 3.422102791369061\n        },\n        {\n            \"id\": 27,\n            \"name\": \"Scholastic School\",\n            \"address\": \"Nishatganj, Lucknow\",\n            \"latitude\": 26.8799991607666,\n            \"longitude\": 80.93000030517578,\n            \"distance\": 4.0285047726374215\n        },\n        {\n            \"id\": 17,\n            \"name\": \"St Joseph School\",\n            \"address\": \"Daliganj, Lucknow\",\n            \"latitude\": 26.875,\n            \"longitude\": 80.91000366210938,\n            \"distance\": 4.759489477596317\n        },\n        {\n            \"id\": 24,\n            \"name\": \"Golden Future Academy\",\n            \"address\": \"Ashiyana, Lucknow\",\n            \"latitude\": 26.799999237060547,\n            \"longitude\": 80.94999694824219,\n            \"distance\": 5.208012272351863\n        },\n        {\n            \"id\": 2,\n            \"name\": \"Delhi Public School\",\n            \"address\": \"Indira Nagar, Lucknow\",\n            \"latitude\": 26.88050079345703,\n            \"longitude\": 80.98560333251953,\n            \"distance\": 5.43681707894545\n        },\n        {\n            \"id\": 26,\n            \"name\": \"Cambridge Public School\",\n            \"address\": \"Kapoorthala, Lucknow\",\n            \"latitude\": 26.899999618530273,\n            \"longitude\": 80.94000244140625,\n            \"distance\": 5.9564273606500775\n        },\n        {\n            \"id\": 11,\n            \"name\": \"Bright Future School\",\n            \"address\": \"Alambagh, Lucknow\",\n            \"latitude\": 26.799999237060547,\n            \"longitude\": 80.9000015258789,\n            \"distance\": 6.913778437877856\n        },\n        {\n            \"id\": 13,\n            \"name\": \"Royal Academy\",\n            \"address\": \"Kursi Road, Lucknow\",\n            \"latitude\": 26.910499572753906,\n            \"longitude\": 80.93000030517578,\n            \"distance\": 7.269505856952818\n        },\n        {\n            \"id\": 10,\n            \"name\": \"Sunrise Public School\",\n            \"address\": \"Gomti Nagar Extension\",\n            \"latitude\": 26.860000610351562,\n            \"longitude\": 81.0199966430664,\n            \"distance\": 7.488286628333923\n        },\n        {\n            \"id\": 23,\n            \"name\": \"Blue Bells School\",\n            \"address\": \"Telibagh, Lucknow\",\n            \"latitude\": 26.780000686645508,\n            \"longitude\": 80.93000030517578,\n            \"distance\": 7.584684260639694\n        },\n        {\n            \"id\": 6,\n            \"name\": \"Lucknow Public School\",\n            \"address\": \"Rajajipuram, Lucknow\",\n            \"latitude\": 26.834999084472656,\n            \"longitude\": 80.87000274658203,\n            \"distance\": 7.651516980984579\n        },\n        {\n            \"id\": 28,\n            \"name\": \"Vision Public School\",\n            \"address\": \"Transport Nagar\",\n            \"latitude\": 26.780000686645508,\n            \"longitude\": 80.91000366210938,\n            \"distance\": 8.232090570019762\n        },\n        {\n            \"id\": 19,\n            \"name\": \"Future Stars School\",\n            \"address\": \"Kalyanpur, Lucknow\",\n            \"latitude\": 26.920000076293945,\n            \"longitude\": 80.95999908447266,\n            \"distance\": 8.268003479752048\n        },\n        {\n            \"id\": 21,\n            \"name\": \"Wisdom Valley School\",\n            \"address\": \"Vrindavan Colony\",\n            \"latitude\": 26.770000457763672,\n            \"longitude\": 80.94000244140625,\n            \"distance\": 8.549345249136328\n        },\n        {\n            \"id\": 8,\n            \"name\": \"Scholars Academy\",\n            \"address\": \"Faizabad Road, Lucknow\",\n            \"latitude\": 26.90999984741211,\n            \"longitude\": 81,\n            \"distance\": 8.844619629930394\n        },\n        {\n            \"id\": 18,\n            \"name\": \"Bright Minds Academy\",\n            \"address\": \"BBD University Area\",\n            \"latitude\": 26.8799991607666,\n            \"longitude\": 81.02999877929688,\n            \"distance\": 9.117962109200555\n        },\n        {\n            \"id\": 4,\n            \"name\": \"Springfield International School\",\n            \"address\": \"Jankipuram, Lucknow\",\n            \"latitude\": 26.92009925842285,\n            \"longitude\": 80.89900207519531,\n            \"distance\": 9.39885655028184\n        },\n        {\n            \"id\": 25,\n            \"name\": \"Knowledge Tree School\",\n            \"address\": \"Chinhat, Lucknow\",\n            \"latitude\": 26.889999389648438,\n            \"longitude\": 81.04000091552734,\n            \"distance\": 10.493765293635258\n        },\n        {\n            \"id\": 9,\n            \"name\": \"Green Valley School\",\n            \"address\": \"Chinhat, Lucknow\",\n            \"latitude\": 26.8799991607666,\n            \"longitude\": 81.05000305175781,\n            \"distance\": 10.960974282059041\n        },\n        {\n            \"id\": 15,\n            \"name\": \"Scholars Public School\",\n            \"address\": \"Sitapur Road, Lucknow\",\n            \"latitude\": 26.940000534057617,\n            \"longitude\": 80.91000366210938,\n            \"distance\": 10.9715157759761\n        },\n        {\n            \"id\": 22,\n            \"name\": \"Sunbeam School\",\n            \"address\": \"PGI Area, Lucknow\",\n            \"latitude\": 26.75,\n            \"longitude\": 80.91999816894531,\n            \"distance\": 11.057918613241718\n        },\n        {\n            \"id\": 7,\n            \"name\": \"City Montessori School\",\n            \"address\": \"Kanpur Road, Lucknow\",\n            \"latitude\": 26.760000228881836,\n            \"longitude\": 80.88999938964844,\n            \"distance\": 11.127960885714236\n        },\n        {\n            \"id\": 20,\n            \"name\": \"Heritage School\",\n            \"address\": \"Sushant Golf City\",\n            \"latitude\": 26.739999771118164,\n            \"longitude\": 80.9800033569336,\n            \"distance\": 12.335233846742632\n        }\n    ],\n    \"message\": \"Schools fetched successfully\",\n    \"success\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "Add School",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Delhi Public School\",\r\n  \"address\": \"Indira Nagar, Lucknow\",\r\n  \"latitude\": 26.8805,\r\n  \"longitude\": 80.9856\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/addSchool",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "addSchool"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Add School",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Delhi Public School\",\r\n  \"address\": \"Indira Nagar, Lucknow\",\r\n  \"latitude\": 26.8805,\r\n  \"longitude\": 80.9856\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/addSchool",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "addSchool"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Access-Control-Allow-Credentials",
+              "value": "true"
+            },
+            {
+              "key": "Access-Control-Expose-Headers",
+              "value": "Authorization"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "89"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"59-PaN5lbKKEd+x5vRI31gxt8+Ae4A\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 08 Mar 2026 10:28:53 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"statusCode\": 200,\n    \"data\": {\n        \"id\": 2\n    },\n    \"message\": \"School created successfully\",\n    \"success\": true\n}"
+        },
+        {
+          "name": "Error - Add School",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Delhi Public School\",\r\n  \"address\": \"Indira Nagar, Lucknow\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/addSchool",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "addSchool"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Vary",
+              "value": "Origin"
+            },
+            {
+              "key": "Access-Control-Allow-Credentials",
+              "value": "true"
+            },
+            {
+              "key": "Access-Control-Expose-Headers",
+              "value": "Authorization"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "207"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"cf-H6SJ8xd+Osi1HzWg1KXOv/cPdvc\""
+            },
+            {
+              "key": "Date",
+              "value": "Sun, 08 Mar 2026 10:29:27 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": false,\n    \"error\": {\n        \"name\": \"VALIDATION_ERROR\",\n        \"message\": \"Invalid data\",\n        \"details\": {\n            \"latitude\": \"Invalid input: expected number, received NaN\",\n            \"longitude\": \"Invalid input: expected number, received NaN\"\n        }\n    }\n}"
+        }
+      ]
+    }
+  ]
+}
